@@ -53,23 +53,21 @@
   <img src="https://skillicons.dev/icons?i=git,github,postman,vscode" alt="Developer tools"/>
 </p>
 
-### 🚀 Projects
 
-*Projects coming soon. Currently working on building and improving practical software applications.*
+### 🚀 Featured Projects
 
-### 🤝 Connect With Me
+#### 🎬 AfterFrame — Cinematic Movie Discovery Platform
+
+A movie discovery platform built to make exploring cinema more engaging through a cinematic interface and rich movie information.
+
+**Tech Stack:** React · JavaScript · Vite · TMDB API
+
+- Discover movies across genres, popularity, ratings, and releases.
+- Explore detailed movie information.
+- Browse films through a dark, cinematic user interface.
 
 <p>
-  <a href="https://www.linkedin.com/in/sham-aher-a3569a404/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="mailto:shamaher26@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-Contact-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
+  <a href="https://after-frame-alpha.vercel.app/">🌐 Live Demo</a> &nbsp; | &nbsp;
+  <a href="https://github.com/shamaherdev/AfterFrame">💻 GitHub Repository</a>
 </p>
 
----
-
-<p align="center">
-  <i>Learning continuously. Building thoughtfully. Improving every day.</i>
-</p>
